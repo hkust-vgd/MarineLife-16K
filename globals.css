@@ -88,6 +88,14 @@ main:focus { outline: none; }
 .teaser-link img { width: 100%; height: auto; }
 .teaser-caption { margin-top: 16px; padding-inline: 2px; color: var(--text-muted); font-size: 14px; line-height: 1.7; text-align: center; font-style: italic; }
 .teaser-caption strong { font-weight: 600; color: var(--text-main); font-style: italic; }
+.news-content { max-width: 980px; margin: 0 auto 48px; }
+.news-content h2 { margin: 0 0 20px; color: var(--text-title); font-size: 34px; font-weight: 700; line-height: 1.25; letter-spacing: -.025em; text-align: center; }
+.news-list { margin: 0; padding: 4px 18px; list-style: none; background: white; border: 1px solid var(--border-color); border-radius: 10px; }
+.news-item { display: flex; align-items: baseline; gap: 16px; padding: 10px 0; font-size: 16px; line-height: 1.6; }
+.news-item + .news-item { border-top: 1px solid var(--border-color); }
+.news-date { flex-shrink: 0; min-width: 52px; color: var(--primary-hover); font-weight: 700; font-variant-numeric: tabular-nums; }
+.news-desc a { color: var(--primary); font-weight: 600; }
+.news-desc a:hover { color: var(--primary-hover); text-decoration: underline; }
 .abstract-content { max-width: 980px; margin: 0 auto; }
 .abstract-content h2 { margin: 0 0 28px; color: var(--text-title); font-size: 34px; font-weight: 700; line-height: 1.25; letter-spacing: -.025em; text-align: center; }
 .abstract-text { font-size: 16px; line-height: 1.8; color: var(--text-main); text-align: left; }
@@ -154,6 +162,10 @@ body.figure-viewer-open { overflow: hidden; }
   .teaser-link { border-radius: 6px; }
   .teaser-caption { font-size: 12px; margin-top: 12px; }
   .abstract-content { margin-top: 0; }
+  .news-content { margin-bottom: 32px; }
+  .news-content h2 { font-size: 28px; margin-bottom: 16px; }
+  .news-list { padding: 2px 14px; }
+  .news-item { gap: 12px; padding: 8px 0; font-size: 14.5px; }
   .abstract-content h2 { font-size: 28px; margin-bottom: 22px; }
   .abstract-text { font-size: 14.5px; line-height: 1.75; }
   .abstract-text p + p { margin-top: 16px; }
